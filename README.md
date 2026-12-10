@@ -110,11 +110,12 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: NguyenTuanBach
+- Mã học viên: 2A202603596
+- Lớp: K5 - Track 1
+- Sản phẩm AI: InternFlow (VIN-15) — Nền tảng quản lý và đồng hành thực tập B2B SaaS cho trường đại học/khoa đào tạo (cổng Sinh viên – Giảng viên, Trợ lý AI chính sách có trích dẫn và Tác tử giám sát tiến độ); 1 việc là 1 lượt hỏi-đáp hoàn chỉnh của Trợ lý chính sách.
+- Nguồn số liệu: Dự án của nhóm (P-089 · InternFlow / VIN-15: `docs/evaluation/04-cost-performance.md`, `docs/evaluation/01-evaluation-metrics.md`, `eval/results/summary.md`, `docs/problem-statement.md`)
+- Link deploy & video demo 3 phút: https://internai.duckdns.org/
 
 | Phần | Ở đâu |
 |---|---|
